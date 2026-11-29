@@ -1,0 +1,15 @@
+
+{
+    "compilerOptions": {
+      "target": "ES2020",
+      "module": "ES2020",
+      "rootDir": "./frontend/src",
+      "outDir": "./backend/static/js",
+      "strict": true,
+      "esModuleInterop": true,
+      "skipLibCheck": true,
+      "forceConsistentCasingInFileNames": true
+    },
+    "include": ["frontend/src/**/*"]
+  }
+  

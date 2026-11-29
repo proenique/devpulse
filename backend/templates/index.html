@@ -1,0 +1,51 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevPulse Full-Stack</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>DevPulse</h1>
+            <button type="button" id="logout-btn" class="btn-secondary">Logout</button>
+        </header>
+
+        <section id="auth-section" class="card">
+            <h2 style="margin-bottom: 0.75rem;">Sign In</h2>
+            <form id="login-form" class="row">
+                <input type="text" id="username-input" placeholder="Username" required />
+                <input type="password" id="password-input" placeholder="Password" required />
+                <button type="submit">Log In</button>
+            </form>
+            <p id="auth-error" style="color: #ef4444; margin-top: 0.5rem;"></p>
+        </section>
+
+        <main id="app-section" style="display: none;">
+            <div id="stats-bar" class="card stats-bar"></div <div class="card">
+            <form id="entry-form" class="row">
+                <input type="text" id="title-input" placeholder="What are you working on?" required />
+                <input type="text" id="category-input" placeholder="Category (e.g. Rust, Django)" style="max-width: 180px;" />
+                <button type="submit">Add Entry</button>
+            </form>
+    </div>
+
+    <div class="card row">
+        <input type="text" id="filter-input" placeholder="Filter by category..." />
+        <button type="button" id="filter-btn">Filter</button>
+        <button type="button" id="clear-filter-btn" class="btn-secondary">Show All</button>
+    </div>
+
+    <ul id="entry-list"></ul>
+    </main>
+    </div>
+
+    <script type="module" src="{% static 'js/app.js' %}"></script>
+</body>
+
+</html>
